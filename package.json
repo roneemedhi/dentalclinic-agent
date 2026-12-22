@@ -1,0 +1,12 @@
+{
+  "name": "dentalclinic-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Qualifies treatment enquiries, answers fee and timing FAQs, and books confirmed consultations before competitors reply.",
+  "scripts": {
+    "test": "node tests/logic.test.mjs",
+    "build": "node -e \"console.log('static app, no build step, publish folder as-is')\"",
+    "serve": "python3 -m http.server 8811"
+  }
+}

@@ -1,0 +1,3 @@
+export function scoreLead({treatment,urgency,budget}){let s=0;const t={implant:40,aligner:35,pain:35,whitening:20,cleaning:15};s+=t[treatment]||0;const u={today:35,week:30,month:15,research:0};s+=u[urgency]||0;const b={ready:25,emi:15,price:0};s+=b[budget]||0;return{score:s,label:s>=75?'Hot':s>=45?'Warm':'Cold',next:s>=75?'Offer earliest consultation slot':s>=45?'Send fee guide, offer consultation':'Share care guide, nurture monthly'}}
+export function enquiryCheck(e){return Boolean(e&&e.name&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e.email||'')&&e.message)}
+export const SLOTS=['Today 4:00 pm','Today 6:30 pm','Tomorrow 10:00 am','Tomorrow 12:30 pm','Tomorrow 5:00 pm','Day after 11:00 am'];
