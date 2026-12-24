@@ -2,7 +2,9 @@
 
 Qualifies treatment enquiries, answers fee and timing FAQs, and books confirmed consultations before competitors reply.
 
-- Proposed live URL (not published yet): https://dentalclinic.productbyronee.me
+🚀 **Live Interactive Demo:** [Launch App](https://dentalclinic.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
+
 - Proposed repo: `roneemedhi/dentalclinic-agent` (not created yet)
 - Buyer: Premium dental, implant and aligner clinics
 - Pricing: ₹14,999 / 30-day pilot, then ₹19,999/mo
