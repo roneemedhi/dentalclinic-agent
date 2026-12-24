@@ -20,4 +20,4 @@ Qualifies treatment enquiries, answers fee and timing FAQs, and books confirmed 
 ## Publish (only after Ronee approval)
 Create public repo `roneemedhi/dentalclinic-agent`, push this folder, deploy Cloudflare Workers static assets with the included `wrangler.jsonc` (custom domain `dentalclinic.productbyronee.me`, workers_dev true), verify title, footer, demo, booking and `/health.json` in a fresh tab. Note Cloudflare Pages soft project limit, Workers route preferred.
 
-Footer: © Ronee Medhi · productbyronee.me · LinkedIn
+© Ronee Medhi · [productbyronee.me](https://productbyronee.me) · [LinkedIn](https://www.linkedin.com/in/roneemedhi)
