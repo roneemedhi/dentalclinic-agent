@@ -1,23 +1,49 @@
 # Dental Clinic FrontDesk Agent
 
-Qualifies treatment enquiries, answers fee and timing FAQs, and books confirmed consultations before competitors reply.
+A FrontDesk AI agent demo for dental clinics. It qualifies treatment enquiries, answers fee and timing FAQs, and books confirmed consultations.
 
 🚀 **Live Interactive Demo:** [Launch App](https://dentalclinic.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-- Proposed repo: `roneemedhi/dentalclinic-agent` (not created yet)
-- Buyer: Premium dental, implant and aligner clinics
-- Pricing: ₹14,999 / 30-day pilot, then ₹19,999/mo
-- Kill criteria: Kill if 30 clinic-owner conversations yield fewer than 2 paid pilots, or booked-consult show rate stays under 40% over 50 bookings.
-- Status: local simulated demo, enquiry-only, no payments, no live messaging, no hardcoded password. Bookings and enquiries save to browser localStorage only; admin inbox exports JSON and CSV.
+![Dental Clinic FrontDesk Agent demo with treatment enquiry and consultation booking flow](docs/preview-desktop.jpg)
 
-## Run locally
-`npm run serve` then open http://localhost:8811
+## Overview
 
-## Test
-`npm test`
+A FrontDesk AI agent demo for dental clinics. It qualifies treatment enquiries, answers fee and timing FAQs, and books confirmed consultations.
 
-## Publish (only after Ronee approval)
-Create public repo `roneemedhi/dentalclinic-agent`, push this folder, deploy Cloudflare Workers static assets with the included `wrangler.jsonc` (custom domain `dentalclinic.productbyronee.me`, workers_dev true), verify title, footer, demo, booking and `/health.json` in a fresh tab. Note Cloudflare Pages soft project limit, Workers route preferred.
+## Who it is for
 
-© Ronee Medhi · [productbyronee.me](https://productbyronee.me) · [LinkedIn](https://www.linkedin.com/in/roneemedhi)
+Premium dental, implant and aligner clinics that lose enquiries when replies are slow.
+
+## Key Capabilities
+
+- Qualifies treatment enquiries before a consultation is booked
+- Answers fee and timing FAQs
+- Books confirmed consultations in the demo flow
+- Simulated demo, enquiry-only, with no live messaging. Bookings and enquiries save to browser localStorage only, with JSON and CSV export from the demo inbox
+
+## Status and notes
+
+A 30-day pilot is listed at ₹14,999, then ₹19,999 a month, enquiry only while payments are paused, so do not pay yet. Enquire via [productbyronee.me](https://productbyronee.me). This is a simulated demo, not a live messaging service.
+
+## Tech Stack
+
+Static HTML, CSS and JavaScript, deployed as Cloudflare Workers static assets (`wrangler.jsonc`). No build step.
+
+## Quickstart
+
+```bash
+git clone https://github.com/roneemedhi/dentalclinic-agent.git
+cd dentalclinic-agent
+npm run serve
+```
+
+Then open http://localhost:8811. Tests: `npm test`.
+
+## Contributing
+
+Issues and pull requests are welcome. Keep changes focused, and never commit secrets or personal information.
+
+## Licence
+
+All rights reserved.
