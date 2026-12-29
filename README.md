@@ -7,6 +7,8 @@ A FrontDesk AI agent demo for dental clinics. It qualifies treatment enquiries, 
 
 ![Dental Clinic FrontDesk Agent demo with treatment enquiry and consultation booking flow](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Overview
 
 A FrontDesk AI agent demo for dental clinics. It qualifies treatment enquiries, answers fee and timing FAQs, and books confirmed consultations.
